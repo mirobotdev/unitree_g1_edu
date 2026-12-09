@@ -1,0 +1,56 @@
+[submodule "upstream/unitree_rl_gym"]
+	path = upstream/unitree_rl_gym
+	url = https://github.com/unitreerobotics/unitree_rl_gym
+	branch = main
+[submodule "upstream/unitree_rl_mjlab"]
+	path = upstream/unitree_rl_mjlab
+	url = https://github.com/unitreerobotics/unitree_rl_mjlab
+	branch = main
+[submodule "upstream/unitree_mujoco"]
+	path = upstream/unitree_mujoco
+	url = https://github.com/unitreerobotics/unitree_mujoco
+	branch = main
+[submodule "upstream/unitree_sim_isaaclab"]
+	path = upstream/unitree_sim_isaaclab
+	url = https://github.com/unitreerobotics/unitree_sim_isaaclab
+	branch = main
+[submodule "upstream/unitree_model"]
+	path = upstream/unitree_model
+	url = https://github.com/unitreerobotics/unitree_model
+	branch = main
+[submodule "upstream/unitree_ros"]
+	path = upstream/unitree_ros
+	url = https://github.com/unitreerobotics/unitree_ros
+	branch = master
+[submodule "upstream/xr_teleoperate"]
+	path = upstream/xr_teleoperate
+	url = https://github.com/unitreerobotics/xr_teleoperate
+	branch = main
+[submodule "upstream/unitree_lerobot"]
+	path = upstream/unitree_lerobot
+	url = https://github.com/unitreerobotics/unitree_lerobot
+	branch = main
+[submodule "upstream/kinect_teleoperate"]
+	path = upstream/kinect_teleoperate
+	url = https://github.com/unitreerobotics/kinect_teleoperate
+	branch = main
+[submodule "upstream/brainco_hand_service"]
+	path = upstream/brainco_hand_service
+	url = https://github.com/unitreerobotics/brainco_hand_service
+	branch = main
+[submodule "upstream/linker_hand_service"]
+	path = upstream/linker_hand_service
+	url = https://github.com/unitreerobotics/linker_hand_service
+	branch = main
+[submodule "upstream/unifolm-vla"]
+	path = upstream/unifolm-vla
+	url = https://github.com/unitreerobotics/unifolm-vla
+	branch = main
+[submodule "upstream/uni_calib"]
+	path = upstream/uni_calib
+	url = https://github.com/unitreerobotics/uni_calib
+	branch = main
+[submodule "upstream/unitree-app-templates"]
+	path = upstream/unitree-app-templates
+	url = https://github.com/unitreerobotics/unitree-app-templates
+	branch = main
